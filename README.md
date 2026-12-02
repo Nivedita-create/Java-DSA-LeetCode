@@ -62,6 +62,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | [0496-next-greater-element-i](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
+| [1019-next-greater-node-in-linked-list](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/2116-check-if-a-parentheses-string-can-be-valid/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
@@ -100,6 +101,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | ------- | ------- |
 | [0496-next-greater-element-i](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0503-next-greater-element-ii/) | Medium |
+| [1019-next-greater-node-in-linked-list](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -109,4 +111,9 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | ------- | ------- |
 | [0496-next-greater-element-i](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0503-next-greater-element-ii/) | Medium |
+| [1019-next-greater-node-in-linked-list](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1019-next-greater-node-in-linked-list](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
 <!---LeetCode Topics End-->
