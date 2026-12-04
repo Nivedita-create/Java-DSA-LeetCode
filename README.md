@@ -99,6 +99,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0283-move-zeroes](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0283-move-zeroes/) | Easy |
 | [0496-next-greater-element-i](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -120,6 +121,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0283-move-zeroes](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0283-move-zeroes/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
