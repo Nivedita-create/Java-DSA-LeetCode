@@ -59,6 +59,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0020-valid-parentheses/) | Easy |
 | [0032-longest-valid-parentheses](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0032-longest-valid-parentheses/) | Hard |
+| [0155-min-stack](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0155-min-stack/) | Medium |
 | [0224-basic-calculator](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0224-basic-calculator/) | Hard |
 | [0227-basic-calculator-ii](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0227-basic-calculator-ii/) | Medium |
 | [0496-next-greater-element-i](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
@@ -145,6 +146,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0155-min-stack](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0155-min-stack/) | Medium |
 | [0901-online-stock-span](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0901-online-stock-span/) | Medium |
 ## Data Stream
 | Problem Name | Difficulty |
