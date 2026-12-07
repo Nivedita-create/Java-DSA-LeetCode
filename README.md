@@ -64,6 +64,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | [0496-next-greater-element-i](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0739-daily-temperatures](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0739-daily-temperatures/) | Medium |
+| [0901-online-stock-span](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0901-online-stock-span/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1019-next-greater-node-in-linked-list](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/2116-check-if-a-parentheses-string-can-be-valid/) | Medium |
@@ -121,6 +122,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | [0496-next-greater-element-i](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0739-daily-temperatures](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0739-daily-temperatures/) | Medium |
+| [0901-online-stock-span](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0901-online-stock-span/) | Medium |
 | [1019-next-greater-node-in-linked-list](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
@@ -140,4 +142,12 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0724-find-pivot-index](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0724-find-pivot-index/) | Easy |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0901-online-stock-span](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0901-online-stock-span/) | Medium |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0901-online-stock-span](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0901-online-stock-span/) | Medium |
 <!---LeetCode Topics End-->
