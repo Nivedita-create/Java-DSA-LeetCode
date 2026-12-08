@@ -114,6 +114,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | [0724-find-pivot-index](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0724-find-pivot-index/) | Easy |
 | [0739-daily-temperatures](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0739-daily-temperatures/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [0986-interval-list-intersections](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0986-interval-list-intersections/) | Medium |
 | [1019-next-greater-node-in-linked-list](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -139,6 +140,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | [0088-merge-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0283-move-zeroes](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0283-move-zeroes/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [0986-interval-list-intersections](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0986-interval-list-intersections/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -158,4 +160,8 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0901-online-stock-span](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0901-online-stock-span/) | Medium |
+## Sweep Line
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0986-interval-list-intersections](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0986-interval-list-intersections/) | Medium |
 <!---LeetCode Topics End-->
