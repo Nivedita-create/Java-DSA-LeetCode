@@ -88,6 +88,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0069-sqrtx](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0069-sqrtx/) | Easy |
 | [0224-basic-calculator](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0224-basic-calculator/) | Hard |
 | [0227-basic-calculator-ii](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0227-basic-calculator-ii/) | Medium |
 ## Recursion
@@ -169,4 +170,12 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0069-sqrtx/) | Easy |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->
