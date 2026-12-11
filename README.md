@@ -113,6 +113,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | [0283-move-zeroes](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0283-move-zeroes/) | Easy |
 | [0496-next-greater-element-i](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0503-next-greater-element-ii/) | Medium |
+| [0704-binary-search](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0704-binary-search/) | Easy |
 | [0724-find-pivot-index](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0724-find-pivot-index/) | Easy |
 | [0739-daily-temperatures](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0739-daily-temperatures/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -179,6 +180,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0069-sqrtx/) | Easy |
+| [0704-binary-search](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0704-binary-search/) | Easy |
 ## Newton's Method
 | Problem Name | Difficulty |
 | ------- | ------- |
