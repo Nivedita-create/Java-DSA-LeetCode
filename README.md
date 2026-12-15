@@ -163,10 +163,12 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | ------- | ------- |
 | [0155-min-stack](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0155-min-stack/) | Medium |
 | [0901-online-stock-span](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0901-online-stock-span/) | Medium |
+| [0933-number-of-recent-calls](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0933-number-of-recent-calls/) | Easy |
 ## Data Stream
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0901-online-stock-span](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0901-online-stock-span/) | Medium |
+| [0933-number-of-recent-calls](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0933-number-of-recent-calls/) | Easy |
 ## Sweep Line
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -185,4 +187,8 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0069-sqrtx/) | Easy |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0933-number-of-recent-calls](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0933-number-of-recent-calls/) | Easy |
 <!---LeetCode Topics End-->
