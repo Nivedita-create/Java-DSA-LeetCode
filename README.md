@@ -124,6 +124,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0496-next-greater-element-i](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 ## Monotonic Stack
@@ -137,6 +138,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0141-linked-list-cycle/) | Easy |
 | [1019-next-greater-node-in-linked-list](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -144,6 +146,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | [0016-3sum-closest](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0016-3sum-closest/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0088-merge-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
+| [0141-linked-list-cycle](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0283-move-zeroes](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0283-move-zeroes/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [0986-interval-list-intersections](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0986-interval-list-intersections/) | Medium |
@@ -191,4 +194,8 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0933-number-of-recent-calls](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0933-number-of-recent-calls/) | Easy |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0141-linked-list-cycle/) | Easy |
 <!---LeetCode Topics End-->
