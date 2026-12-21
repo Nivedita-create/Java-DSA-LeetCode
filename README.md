@@ -52,6 +52,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | [0224-basic-calculator](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0224-basic-calculator/) | Hard |
 | [0227-basic-calculator-ii](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0227-basic-calculator-ii/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0344-reverse-string](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0344-reverse-string/) | Easy |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/2116-check-if-a-parentheses-string-can-be-valid/) | Medium |
 ## Stack
@@ -151,6 +152,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | [0141-linked-list-cycle](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0283-move-zeroes](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0283-move-zeroes/) | Easy |
+| [0344-reverse-string](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0344-reverse-string/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [0986-interval-list-intersections](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0986-interval-list-intersections/) | Medium |
 ## Sorting
