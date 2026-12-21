@@ -110,6 +110,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | ------- | ------- |
 | [0016-3sum-closest](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0016-3sum-closest/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0027-remove-element](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0027-remove-element/) | Easy |
 | [0088-merge-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0283-move-zeroes](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0283-move-zeroes/) | Easy |
 | [0496-next-greater-element-i](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
@@ -148,6 +149,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | ------- | ------- |
 | [0016-3sum-closest](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0016-3sum-closest/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0027-remove-element](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0027-remove-element/) | Easy |
 | [0088-merge-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0141-linked-list-cycle](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
