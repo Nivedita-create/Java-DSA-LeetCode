@@ -114,6 +114,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | [0027-remove-element](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0027-remove-element/) | Easy |
 | [0088-merge-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0219-contains-duplicate-ii](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0283-move-zeroes](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0283-move-zeroes/) | Easy |
 | [0496-next-greater-element-i](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0503-next-greater-element-ii/) | Medium |
@@ -131,6 +132,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
+| [0219-contains-duplicate-ii](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0496-next-greater-element-i](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 ## Monotonic Stack
@@ -189,6 +191,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0219-contains-duplicate-ii](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
