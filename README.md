@@ -112,6 +112,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | [0016-3sum-closest](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0016-3sum-closest/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0027-remove-element/) | Easy |
+| [0075-sort-colors](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
@@ -155,6 +156,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | [0016-3sum-closest](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0016-3sum-closest/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0027-remove-element/) | Easy |
+| [0075-sort-colors](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0141-linked-list-cycle](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
@@ -166,6 +168,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0016-3sum-closest](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0016-3sum-closest/) | Medium |
+| [0075-sort-colors](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Prefix Sum
@@ -212,4 +215,12 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0141-linked-list-cycle/) | Easy |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0075-sort-colors/) | Medium |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->
