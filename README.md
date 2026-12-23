@@ -87,6 +87,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | ------- | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0845-longest-mountain-in-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0845-longest-mountain-in-array/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -123,6 +124,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | [0704-binary-search](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0704-binary-search/) | Easy |
 | [0724-find-pivot-index](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0724-find-pivot-index/) | Easy |
 | [0739-daily-temperatures](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0739-daily-temperatures/) | Medium |
+| [0845-longest-mountain-in-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0845-longest-mountain-in-array/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [0986-interval-list-intersections](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0986-interval-list-intersections/) | Medium |
 | [1019-next-greater-node-in-linked-list](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
@@ -162,6 +164,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | [0160-intersection-of-two-linked-lists](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0283-move-zeroes](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0344-reverse-string/) | Easy |
+| [0845-longest-mountain-in-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0845-longest-mountain-in-array/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [0986-interval-list-intersections](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0986-interval-list-intersections/) | Medium |
 ## Sorting
@@ -223,4 +226,8 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0075-sort-colors/) | Medium |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0845-longest-mountain-in-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0845-longest-mountain-in-array/) | Medium |
 <!---LeetCode Topics End-->
