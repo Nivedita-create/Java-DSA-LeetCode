@@ -130,6 +130,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | [1019-next-greater-node-in-linked-list](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/1019-next-greater-node-in-linked-list/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
+| [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/1413-minimum-value-to-get-positive-step-by-step-sum/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -179,6 +180,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | ------- | ------- |
 | [0724-find-pivot-index](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0724-find-pivot-index/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
+| [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/1413-minimum-value-to-get-positive-step-by-step-sum/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
