@@ -116,6 +116,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | [0075-sort-colors](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0209-minimum-size-subarray-sum](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0283-move-zeroes](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0283-move-zeroes/) | Easy |
 | [0496-next-greater-element-i](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
@@ -178,6 +179,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0724-find-pivot-index](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0724-find-pivot-index/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/1413-minimum-value-to-get-positive-step-by-step-sum/) | Easy |
@@ -199,6 +201,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
@@ -207,6 +210,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0069-sqrtx/) | Easy |
+| [0209-minimum-size-subarray-sum](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0704-binary-search](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0704-binary-search/) | Easy |
 ## Newton's Method
 | Problem Name | Difficulty |
