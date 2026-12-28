@@ -60,6 +60,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0020-valid-parentheses/) | Easy |
 | [0032-longest-valid-parentheses](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0032-longest-valid-parentheses/) | Hard |
+| [0094-binary-tree-inorder-traversal](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0155-min-stack](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0155-min-stack/) | Medium |
 | [0224-basic-calculator](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0224-basic-calculator/) | Hard |
 | [0227-basic-calculator-ii](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0227-basic-calculator-ii/) | Medium |
@@ -236,4 +237,16 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0845-longest-mountain-in-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0845-longest-mountain-in-array/) | Medium |
+## Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 <!---LeetCode Topics End-->
