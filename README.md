@@ -110,6 +110,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0301-remove-invalid-parentheses](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -142,6 +143,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | [0160-intersection-of-two-linked-lists](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0496-next-greater-element-i](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1248-count-number-of-nice-subarrays](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
@@ -179,6 +181,7 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | [0075-sort-colors](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -245,16 +248,19 @@ Aspiring Java Developer focused on building strong programming, analytical and p
 | [0094-binary-tree-inorder-traversal](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
+| [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Nivedita-create/Java-DSA-LeetCode/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 <!---LeetCode Topics End-->
